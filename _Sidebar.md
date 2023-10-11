@@ -1,18 +1,8 @@
 # Craft2 Development
 
-<details>
+<details open>
 <summary>Perkul</summary>
-Installation
-<details>
-<summary>Config</summary>
-Information
-</details>
-</details>
-<details>
-<summary>Stelon</summary>
-Installation
-<details>
-<summary>Config</summary>
-Information
-</details>
+
+- [Installation](https://craft2.net)
+- [Config](https://craft2.net)
 </details>

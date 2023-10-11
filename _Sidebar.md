@@ -1,6 +1,6 @@
 # Craft2 Development
 
-* <details>
+<details>
 <summary>Perkul</summary>
 Installation
 <details>
@@ -8,7 +8,7 @@ Installation
 Information
 </details>
 </details>
-* <details>
+<details>
 <summary>Stelon</summary>
 Installation
 <details>

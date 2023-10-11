@@ -1,4 +1,4 @@
-# Craft2 Development
+# Craft2.net Wiki
 
 <details open>
 <summary>Perkul</summary>

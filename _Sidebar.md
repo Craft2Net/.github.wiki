@@ -1,22 +1,22 @@
 # Craft2 Development
 
 <details>
-<summary>## Perkul</summary>
+<summary>Perkul</summary>
 <br>
-- Instillation
+Installation
 <details>
 <summary>Config</summary>
 <br>
-- Information
+Information
 </details>
 </details>
 <details>
-<summary>## Stelon</summary>
+<summary>Stelon</summary>
 <br>
-- Instillation
+Installation
 <details>
 <summary>Config</summary>
 <br>
-- Information
+Information
 </details>
 </details>
